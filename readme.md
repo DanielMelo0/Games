@@ -43,7 +43,7 @@ Welcome to the ultimate repository of nostalgic and classic games built from scr
     </td>
     <td width="33%" valign="top">
       <strong>❌ <a href="./TICTACTOE">TICTACTOE</a></strong><br><br>
-      The ultimate quick 3x3 classic game with Player vs. Player and smart AI difficulty levels.
+      The ultimate quick 3x3 classic game with Player vs. Player.
     </td>
   </tr>
 </table>
@@ -52,21 +52,20 @@ Welcome to the ultimate repository of nostalgic and classic games built from scr
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/Games-Collection.git
+git clone https://github.com/DanielMelo0/Games.git
 
 # Navigate into the project
-cd Games-Collection
+cd Games
 
 # Run your game of choice (e.g. Chess)
 cd CHESS
-python main.py
+
 ```
 
 ## 🛠️ Features & Stack
 
-- Pure Python / JavaScript / Pygame / Canvas implementations
+- HTML5 / CSS3 / JavaScript / Canvas implementations
 - Zero heavy dependencies - lightweight & fast
-- Complete local multiplayer & smart AI opponent modes
 - Clean, well-commented code, beginner-friendly
 
 ## 🤝 Contributing & License
