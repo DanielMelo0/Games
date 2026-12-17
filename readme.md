@@ -9,7 +9,7 @@ A curated repository of classic board, puzzle, and arcade games
 ![languages](https://img.shields.io/badge/languages-Python%20%E2%80%A2%20JavaScript%20%E2%80%A2%20C%2B%2B-yellow)
 
 <!-- Substitua o link abaixo pelo banner/imagem que você salvou no seu repositório -->
-![Classic Games Banner](banner.png)
+![Classic Games Banner](banner.jpeg)
 
 # 🕹️ Classic Games Repository
 
